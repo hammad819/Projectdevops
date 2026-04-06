@@ -582,3 +582,39 @@ useradd -m -s "/bin/bash" linux
 passwd linux
 ls
 cd linux?
+ls
+clear
+sudo yum update -y
+sudo yum install git -y
+git --version 
+git init 
+git config --global user.name "hammad"
+git show
+clear 
+git config --global user.email "hammad@mail.com"
+cd home/
+ls
+cd Desktop/
+ls
+cd ..
+cat Documents/
+cd Documents/
+ls
+cd ..
+ls
+git init 
+cd git
+cd Desktop/
+mkdir copy.file
+cd copy.file/
+[200~https://github.com/hammad819/Projectdevops.git~
+ls
+cd ..
+git remote add origin https://github.com/hammad819/Projectdevops.git
+git add .
+git commit -m "first commit"
+git push -u origin master 
+git config --global --unset credential.helper
+git branch 
+git push -u origin master 
+git show
